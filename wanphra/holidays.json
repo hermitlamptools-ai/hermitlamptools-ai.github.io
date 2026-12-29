@@ -1,0 +1,147 @@
+{
+ "version": 2,
+ "updated": "2026-12-24",
+ "verified": false,
+ "from": "2026-12-01",
+ "to": "2027-12-31",
+ "note": "2570: no cabinet resolution yet (checked 2026-12-24); substitutes by the weekend rule; Royal Ploughing Day not announced",
+ "holidays": [
+  {
+   "date": "2026-12-05",
+   "th": "วันพ่อแห่งชาติ",
+   "en": "Father's Day",
+   "icon": "father"
+  },
+  {
+   "date": "2026-12-07",
+   "th": "หยุดชดเชยวันพ่อแห่งชาติ",
+   "en": "Father's Day (substitute)",
+   "icon": null,
+   "substitute": true
+  },
+  {
+   "date": "2026-12-10",
+   "th": "วันรัฐธรรมนูญ",
+   "en": "Constitution Day",
+   "icon": "constitution"
+  },
+  {
+   "date": "2026-12-31",
+   "th": "วันสิ้นปี",
+   "en": "New Year's Eve",
+   "icon": "yearEnd"
+  },
+  {
+   "date": "2027-01-01",
+   "th": "วันขึ้นปีใหม่",
+   "en": "New Year's Day",
+   "icon": "newYear"
+  },
+  {
+   "date": "2027-02-22",
+   "th": "หยุดชดเชยวันมาฆบูชา",
+   "en": "Makha Bucha (substitute)",
+   "icon": null,
+   "substitute": true
+  },
+  {
+   "date": "2027-04-06",
+   "th": "วันจักรี",
+   "en": "Chakri Memorial Day",
+   "icon": "garland"
+  },
+  {
+   "date": "2027-04-13",
+   "th": "วันสงกรานต์",
+   "en": "Songkran",
+   "icon": "songkran"
+  },
+  {
+   "date": "2027-04-14",
+   "th": "วันสงกรานต์",
+   "en": "Songkran",
+   "icon": "songkran"
+  },
+  {
+   "date": "2027-04-15",
+   "th": "วันสงกรานต์",
+   "en": "Songkran",
+   "icon": "songkran"
+  },
+  {
+   "date": "2027-05-04",
+   "th": "วันฉัตรมงคล",
+   "en": "Coronation Day",
+   "icon": "garland"
+  },
+  {
+   "date": "2027-06-03",
+   "th": "วันเฉลิมพระชนมพรรษาสมเด็จพระราชินี",
+   "en": "Queen's Birthday",
+   "icon": "garland"
+  },
+  {
+   "date": "2027-07-20",
+   "th": "หยุดชดเชยวันอาสาฬหบูชา",
+   "en": "Asalha Bucha (substitute)",
+   "icon": null,
+   "substitute": true
+  },
+  {
+   "date": "2027-07-28",
+   "th": "วันเฉลิมพระชนมพรรษาพระบาทสมเด็จพระเจ้าอยู่หัว",
+   "en": "King's Birthday",
+   "icon": "garland"
+  },
+  {
+   "date": "2027-08-12",
+   "th": "วันแม่แห่งชาติ",
+   "en": "Mother's Day",
+   "icon": "mother"
+  },
+  {
+   "date": "2027-10-13",
+   "th": "วันคล้ายวันสวรรคต รัชกาลที่ 9",
+   "en": "King Bhumibol Memorial Day",
+   "icon": "garland"
+  },
+  {
+   "date": "2027-10-23",
+   "th": "วันปิยมหาราช",
+   "en": "Chulalongkorn Day",
+   "icon": "garland"
+  },
+  {
+   "date": "2027-10-25",
+   "th": "หยุดชดเชยวันปิยมหาราช",
+   "en": "Chulalongkorn Day (substitute)",
+   "icon": null,
+   "substitute": true
+  },
+  {
+   "date": "2027-12-05",
+   "th": "วันพ่อแห่งชาติ",
+   "en": "Father's Day",
+   "icon": "father"
+  },
+  {
+   "date": "2027-12-06",
+   "th": "หยุดชดเชยวันพ่อแห่งชาติ",
+   "en": "Father's Day (substitute)",
+   "icon": null,
+   "substitute": true
+  },
+  {
+   "date": "2027-12-10",
+   "th": "วันรัฐธรรมนูญ",
+   "en": "Constitution Day",
+   "icon": "constitution"
+  },
+  {
+   "date": "2027-12-31",
+   "th": "วันสิ้นปี",
+   "en": "New Year's Eve",
+   "icon": "yearEnd"
+  }
+ ]
+}
